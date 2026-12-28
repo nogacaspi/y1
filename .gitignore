@@ -1,0 +1,5 @@
+.env
+API.env
+__pycache__/
+WebsiteDatabase.db
+.venv/
